@@ -117,6 +117,9 @@ jobs:
             ### macOS
             1. Unzip and move `Silent Buffer.app` to your Applications folder
             2. Right-click → Open on first launch (Gatekeeper bypass for unsigned apps)
+            3. If macOS still blocks it, run this in Terminal:
+               xattr -cr "/Applications/Silent Buffer.app"
+            4. The app will open normally after that — this is a one-time step
 
             ### Windows
             1. Unzip and run `Silent Buffer.exe`

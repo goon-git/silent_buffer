@@ -131,3 +131,4 @@ jobs:
             Silent-Buffer-${{ github.ref_name }}-Windows.zip
           draft: false
           prerelease: ${{ contains(github.ref_name, '-') }}
+          allowUpdates: true
